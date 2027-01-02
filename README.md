@@ -23,3 +23,7 @@ Using the MIT License for this repository allows external developers, software v
 ## License
 
 This repository is licensed under the [MIT License](LICENSE).
+
+## Trademarks & Non-Affiliation
+
+"Mission Vishwakarma", "Jantar", "Mantar", and associated logos are trademarks of Ram Shanker. AutoCAD® and DXF™ are trademarks or registered trademarks of Autodesk, Inc. STAAD® and STAAD.Pro® are registered trademarks of Bentley Systems, Incorporated. All other product names and trademarks are the property of their respective owners. Use of third-party names is solely for identification and interoperability and does not imply endorsement or affiliation.
